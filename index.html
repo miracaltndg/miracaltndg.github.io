@@ -10,13 +10,6 @@ h1{margin-bottom:4px}
 .sub{color:#666;margin-top:0}
 a{color:#0b63c5}
 ul{padding-left:20px}
-.stores{display:flex;flex-wrap:wrap;gap:12px;margin:24px 0}
-.store{flex:1 1 240px;box-sizing:border-box;min-height:64px;padding:12px 16px;display:flex;flex-direction:column;justify-content:center;text-align:center;line-height:1.35;border:2px solid #0b63c5;border-radius:12px;background:#0b63c5;color:#fff;text-decoration:none}
-.store b{font-size:18px}
-.store span{font-size:15px}
-.store:hover,.store:focus-visible{text-decoration:underline}
-.store:focus-visible{outline:3px solid #222;outline-offset:2px}
-.android .ios-link,.ios .android-link{background:#fff;color:#0b63c5}
 </style>
 </head>
 <body>
@@ -26,20 +19,6 @@ ul{padding-left:20px}
 <h2>Taste Route: Merge &amp; Travel</h2>
 <p>Merge tasty treats, serve your customers and paint famous landmarks around the world.<br>
 Lezzetleri birleştir, müşterilerine servis yap ve dünyanın ünlü yapılarını boya.</p>
-
-<div class="stores" id="stores">
-<a class="store android-link" href="https://play.google.com/store/apps/details?id=com.miracgames.tasteroute"><b>Get it on Google Play</b><span lang="tr">Google Play'den indir</span></a>
-<a class="store ios-link" href="https://apps.apple.com/app/id6850557757"><b>Download on the App Store</b><span lang="tr">App Store'dan indir</span></a>
-</div>
-<script>
-// Highlight the button for this phone; both buttons always stay visible.
-(function () {
-  var ua = navigator.userAgent;
-  var ios = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
-  var os = /Android/.test(ua) ? 'android' : ios ? 'ios' : '';
-  if (os) document.getElementById('stores').classList.add(os);
-})();
-</script>
 
 <ul>
 <li><a href="https://sites.google.com/view/tasteroute-privacy/ana-sayfa">Privacy Policy · Gizlilik Politikası</a></li>
